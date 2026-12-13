@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arbab WhatsApp Unban Tool</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #071b17;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: #102b24;
+    width: 100%;
+    max-width: 430px;
+    padding: 28px 22px;
+    border-radius: 18px;
+    text-align: center;
+    border: 1px solid #176d4c;
+    box-shadow: 0 0 25px #00c87930;
+}
+
+.logo {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    color: #25d366;
+    font-size: 25px;
+}
+
+h2 {
+    font-size: 19px;
+    margin-top: 5px;
+}
+
+.subtitle {
+    color: #b5c9c0;
+    font-size: 14px;
+    margin: 15px 0 25px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    color: #25d366;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    background: #071b17;
+    border: 1px solid #26865c;
+    border-radius: 9px;
+    color: white;
+    font-size: 16px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+button, .channel-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    margin-top: 12px;
+    background: #25d366;
+    color: #062116;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:hover, .channel-btn:hover {
+    opacity: 0.85;
+}
+
+.secondary {
+    background: #075e54;
+    color: white;
+}
+
+.channel-btn {
+    background: #128c7e;
+    color: white;
+}
+
+#result {
+    display: none;
+    text-align: left;
+    margin-top: 20px;
+    padding: 15px;
+    background: #071b17;
+    border-radius: 10px;
+    border: 1px solid #26865c;
+    line-height: 1.6;
+    font-size: 14px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.footer {
+    color: #9cb4a8;
+    font-size: 12px;
+    margin-top: 25px;
+    line-height: 1.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="logo">🟢</div>
+
+<h1>ARBAB WHATSAPP</h1>
+<h2>UNBAN TOOL</h2>
+
+<p class="subtitle">
+WhatsApp Account Appeal Generator
+</p>
+
+<label>Enter WhatsApp Number</label>
+
+<input type="tel"
+id="number"
+placeholder="+923001234567">
+
+<button onclick="generateAppeal()">
+Generate Unban Appeal
+</button>
+
+<div id="result"></div>
+
+<button id="copyBtn"
+class="secondary"
+style="display:none"
+onclick="copyAppeal()">
+📋 Copy Appeal
+</button>
+
+<a class="channel-btn"
+href="https://whatsapp.com/channel/0029Vb8VroCEKyZPV343Hp2f"
+target="_blank"
+rel="noopener">
+📢 JOIN OUR WHATSAPP CHANNEL
+</a>
+
+<a class="channel-btn"
+href="https://www.whatsapp.com/contact/"
+target="_blank"
+rel="noopener">
+💬 WHATSAPP OFFICIAL SUPPORT
+</a>
+
+<div class="footer">
+Developed By Arbab ❤️
+<br>
+Official Appeal Assistance
+<br>
+© 2026 All Rights Reserved
+</div>
+
+</div>
+
+<script>
+
+let appealText = "";
+
+function generateAppeal() {
+
+let number = document.getElementById("number").value.trim();
+
+if (!/^\+?[0-9]{8,15}$/.test(number)) {
+alert("Please enter a valid WhatsApp number!");
+return;
+}
+
+appealText =
+`Subject: Request to Review Banned WhatsApp Account
+
+Dear WhatsApp Support Team,
+
+My WhatsApp number is ${number}.
+
+My account has been banned. I kindly request you to review my account.
+
+If I have unintentionally violated any policy, I sincerely apologize.
+
+Please review my account and restore access if possible.
+
+Thank you for your support.
+
+Regards,
+WhatsApp User`;
+
+document.getElementById("result").style.display = "block";
+document.getElementById("result").innerText = appealText;
+
+document.getElementById("copyBtn").style.display = "block";
+
+}
+
+function copyAppeal() {
+
+if (navigator.clipboard) {
+navigator.clipboard.writeText(appealText)
+.then(() => alert("Appeal Copied Successfully!"))
+.catch(() => alert("Please copy manually."));
+} else {
+alert("Clipboard not supported by this browser.");
+}
+
+}
+
+</script>
+
+</body>
+</html>
